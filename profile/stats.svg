@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Vlad Frangu&#39;s GitHub Stats, Rank: S</title>
-        <desc id="descId">Total Stars Earned: 34865, Total Commits  : 8072, Total PRs: 1902, Total Issues: 267, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 34866, Total Commits  : 8080, Total PRs: 1924, Total Issues: 267, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 0.7274728095671329;
+        stroke-dashoffset: 0.7256900348405168;
       }
     }
   
